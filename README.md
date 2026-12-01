@@ -1,3 +1,5 @@
+# **DEFUNCT NOTICE. TL;DR: EVERYTHING NEW IS AI SLOP, I'M NO LONGER MAINTAINING THIS INDEX.**
+
 # IRC Today
 
 *Internet Relay Chat (IRC) is a free and open client-server communications protocol for anyone to use and build software upon. Originally created in 1988, it still is actively used and developed by the community as of today.*
